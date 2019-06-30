@@ -43,7 +43,11 @@ Bitcoins nonce is about 200 quintillion
 
 ## References
 [https://www.btcwires.com/round-the-block/how-long-does-it-to-mine-1-bitcoin-btc/](https://www.btcwires.com/round-the-block/how-long-does-it-to-mine-1-bitcoin-btc/)
-[https://www.packtpub.com/application-development/learn-javascript-build-your-own-blockchain-video](https://www.packtpub.com/application-development/learn-javascript-build-your-own-blockchain-video)
+
+[https://www.packtpub.com/application-development/learn-javascript-build-your-own-blockchain-video]
+(https://www.packtpub.com/application-development/learn-javascript-build-your-own-blockchain-video)
+
 [https://en.bitcoin.it/wiki/Mining](https://en.bitcoin.it/wiki/Mining)
+
 [https://www.amazon.com/dp/B0785WDHS3 (Highly recommended)](https://www.amazon.com/dp/B0785WDHS3)
 
